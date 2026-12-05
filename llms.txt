@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://distribuidorindependienteherbalife.vilanovailageltru.info/) — default
-- [Español](https://distribuidorindependienteherbalife.vilanovailageltru.info/es/)
-- [English](https://distribuidorindependienteherbalife.vilanovailageltru.info/en/)
+- [Català](https://distribuidor-independiente-herbalife.vilanovailageltru.info/) — default
+- [Español](https://distribuidor-independiente-herbalife.vilanovailageltru.info/es/)
+- [English](https://distribuidor-independiente-herbalife.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://distribuidorindependienteherbalife.vilanovailageltru.info
-- Sitemap: https://distribuidorindependienteherbalife.vilanovailageltru.info/sitemap.xml
+- Home: https://distribuidor-independiente-herbalife.vilanovailageltru.info
+- Sitemap: https://distribuidor-independiente-herbalife.vilanovailageltru.info/sitemap.xml

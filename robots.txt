@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://distribuidorindependienteherbalife.vilanovailageltru.info/sitemap.xml
+Sitemap: https://distribuidor-independiente-herbalife.vilanovailageltru.info/sitemap.xml
